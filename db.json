@@ -1,0 +1,180 @@
+{
+  "products": [
+    {
+      "id": "12",
+      "name": "office chair",
+      "price": "1000000",
+      "description": "Ergonomic office chair with lumbar support, adjustable height, and cushioned seat for maximum comfort during long work sessions.",
+      "image": "https://images.pexels.com/photos/6878183/pexels-photo-6878183.jpeg"
+    },
+    {
+      "id": "13",
+      "name": "office desk",
+      "price": "250000",
+      "description": "Spacious office desk with ample work surface, cable management, and sturdy construction for professional workspace setup.",
+      "image": "https://images.pexels.com/photos/159839/office-home-house-desk-159839.jpeg"
+    },
+    {
+      "id": "14",
+      "name": "Conference table",
+      "price": "2000000",
+      "description": "Large conference table perfect for meetings and presentations with smooth surface and modern design accommodating multiple participants.",
+      "image": "https://images.pexels.com/photos/3767172/pexels-photo-3767172.jpeg"
+    },
+    {
+      "id": "15",
+      "name": "Storage rack",
+      "price": "150000",
+      "description": "Heavy-duty storage rack with multiple shelves and adjustable levels for efficient organization and space management in offices.",
+      "image": "https://images.pexels.com/photos/6368946/pexels-photo-6368946.jpeg"
+    },
+    {
+      "id": "16",
+      "name": "Server",
+      "price": "500000",
+      "description": "Reliable server system with high processing power, storage capacity, and redundancy features for enterprise data management.",
+      "image": "https://images.pexels.com/photos/4597280/pexels-photo-4597280.jpeg"
+    },
+    {
+      "id": "17",
+      "name": "Printer",
+      "price": "2450000",
+      "description": "High-performance printer with fast printing speed, color capability, and network connectivity for office document production.",
+      "image": "https://images.pexels.com/photos/11833899/pexels-photo-11833899.jpeg"
+    },
+    {
+      "id": "18",
+      "name": "Desktop computer",
+      "price": "3500000",
+      "description": "Powerful desktop computer with latest processor, high RAM, and graphics capability for demanding professional and creative tasks.",
+      "image": "https://images.pexels.com/photos/5082562/pexels-photo-5082562.jpeg"
+    },
+    {
+      "id": "19",
+      "name": "Headphones",
+      "price": "99000",
+      "description": "Premium wireless headphones with noise cancellation, extended battery life, and crystal-clear audio for immersive listening experience.",
+      "image": "https://images.pexels.com/photos/3394654/pexels-photo-3394654.jpeg"
+    },
+    {
+      "id": "20",
+      "name": "Monitor",
+      "price": "7500000",
+      "description": "Ultra-wide high-resolution monitor with vivid colors, fast refresh rate, and adjustable stand for enhanced productivity and gaming.",
+      "image": "https://images.pexels.com/photos/326501/pexels-photo-326501.jpeg"
+    },
+    {
+      "id": "30",
+      "name": "Cameras",
+      "price": "250000",
+      "description": "Professional digital camera with high megapixel sensor, optical zoom, and advanced features for photography and video recording.",
+      "image": "https://images.pexels.com/photos/6627248/pexels-photo-6627248.jpeg"
+    },
+    {
+      "name": "test",
+      "price": "1000",
+      "description": "test",
+      "image": "https://www.pexels.com/photo/charming-street-view-in-san-daniele-del-friuli-36539127/",
+      "id": "Wzj7qBH5W_U"
+    }
+  ],
+  "customers": [
+    {
+      "id": "1",
+      "name": "John Smith",
+      "phone": "+1-555-0123",
+      "address": "123 Main Street, New York, NY 10001"
+    },
+    {
+      "id": "2",
+      "name": "Sarah Johnson",
+      "phone": "+1-555-0456",
+      "address": "456 Oak Avenue, Los Angeles, CA 90210"
+    },
+    {
+      "id": "3",
+      "name": "Michael Brown",
+      "phone": "+1-555-0789",
+      "address": "789 Pine Road, Chicago, IL 60601"
+    },
+    {
+      "id": "4",
+      "name": "Emily Davis",
+      "phone": "+1-555-0321",
+      "address": "321 Elm Street, Houston, TX 77001"
+    },
+    {
+      "id": "5",
+      "name": "David Wilson",
+      "phone": "+1-555-0654",
+      "address": "654 Maple Drive, Phoenix, AZ 85001"
+    },
+    {
+      "id": "6",
+      "name": "Lisa Garcia",
+      "phone": "+1-555-0987",
+      "address": "987 Cedar Lane, Philadelphia, PA 19101"
+    },
+    {
+      "id": "7",
+      "name": "Robert Martinez",
+      "phone": "+1-555-0210",
+      "address": "210 Birch Street, San Antonio, TX 78201"
+    },
+    {
+      "id": "8",
+      "name": "Jennifer Anderson",
+      "phone": "+1-555-0543",
+      "address": "543 Spruce Avenue, San Diego, CA 92101"
+    },
+    {
+      "id": "9",
+      "name": "Christopher Lee",
+      "phone": "+1-555-0876",
+      "address": "876 Willow Road, Dallas, TX 75201"
+    },
+    {
+      "id": "10",
+      "name": "Amanda White",
+      "phone": "+1-555-0309",
+      "address": "309 Poplar Drive, San Jose, CA 95101"
+    },
+    {
+      "id": "11",
+      "name": "Daniel Thompson",
+      "phone": "+1-555-0642",
+      "address": "642 Chestnut Street, Austin, TX 78701"
+    },
+    {
+      "id": "12",
+      "name": "Michelle Rodriguez",
+      "phone": "+1-555-0975",
+      "address": "975 Redwood Lane, Jacksonville, FL 32099"
+    },
+    {
+      "id": "13",
+      "name": "James Harris",
+      "phone": "+1-555-0208",
+      "address": "208 Magnolia Avenue, Fort Worth, TX 76101"
+    },
+    {
+      "id": "14",
+      "name": "Jessica Clark",
+      "phone": "+1-555-0541",
+      "address": "541 Cypress Drive, Columbus, OH 43201"
+    },
+    {
+      "id": "15",
+      "name": "Matthew Lewis",
+      "phone": "+1-555-0874",
+      "address": "874 Hickory Street, Indianapolis, IN 46201"
+    },
+    {
+      "id": "16",
+      "name": "Ashley Walker",
+      "phone": "+1-555-0307",
+      "address": "307 Juniper Road, Charlotte, NC 28201"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
